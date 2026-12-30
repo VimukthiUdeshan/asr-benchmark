@@ -18,17 +18,7 @@ flowchart LR
     H --> R[(results/runs/*.json)]
 ```
 
-## Results  (fill in from results/summary.md; hardware: <your CPU>, int8)
-TODO: paste tables here: model comparison, SNR sweep, preprocessing ablation, own-data slices.
-
-## Findings, limitations, lessons learned
-TODO: be honest about: small sample sizes, one noise type, read-speech vs spontaneous speech,
-normaliser choices, whether preprocessing helped or hurt, hallucination examples.
-
 ## Quickstart
-See "Run it on your laptop" below (or the chat instructions).
-
-## Run it on your laptop
 ```bash
 python -m venv .venv
 source .venv/bin/activate            # Windows PowerShell: .venv\Scripts\Activate.ps1
