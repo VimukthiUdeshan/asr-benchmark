@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# big / private data (manifests, references and results ARE committed)
+data/raw/
+data/noisy/
+data/own/audio/

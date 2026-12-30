@@ -1,0 +1,4 @@
+file,speaker,device,environment,reference
+clip01.wav,me,laptop,quiet,"The meeting starts at nine thirty tomorrow morning."
+clip02.wav,me,phone,noisy,"Please send the invoice to the finance team by Friday."
+clip03.wav,friend1,phone,quiet,"I would like to book a table for four people at seven."

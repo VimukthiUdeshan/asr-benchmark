@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asr-benchmark"
+version = "0.1.0"
+description = "Speech-to-text pipeline and benchmark (faster-whisper + WER harness)"
+requires-python = ">=3.9"
+dependencies = [
+    "faster-whisper>=1.0.3",
+    "av>=11,<17",  # av 17+ breaks faster-whisper audio decoding
+    "jiwer>=3.0.0",
+    "whisper-normalizer>=0.0.10",
+    "noisereduce>=3.0.0",
+    "soundfile>=0.12",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
